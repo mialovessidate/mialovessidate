@@ -2,7 +2,7 @@
  
  <img width="20" height="20" alt="IMG_1929" src="https://github.com/user-attachments/assets/007e55c1-5460-42e0-9c1e-becf87325b6e" />   ⠀ ⠀ᗰia   ⠀ ⠀˖     ⠀ 𝒮he  / him  
   ⠀ ⠀ 𝙏aken        ⠀ilmbf    <3 ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀
-  [ata](https://miadatecanon.atabook.org) ⠀ ⠀ ✦⠀    ⠀ ⠀   ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀𝒩on-sharing  idate yume !! ⠀ ⠀ ⠀  ⠀  <img width="20" height="20" alt="IMG_1927" src="https://github.com/user-attachments/assets/07227d52-a13c-4eb3-a140-84f4253cf727" /> ⠀ ⠀
+  [ata](https://miadatecanon.atabook.org) ⠀ ⠀ ✦⠀    ⠀ ⠀   ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀𝒩on-sharing  idate yume !! ⠀ ⠀ ⠀  ⠀   ⠀ ⠀   ⠀ ⠀⠀ ⠀ ⠀   <img width="20" height="20" alt="IMG_1927" src="https://github.com/user-attachments/assets/07227d52-a13c-4eb3-a140-84f4253cf727" /> ⠀ ⠀
 
 
 
